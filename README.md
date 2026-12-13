@@ -3,8 +3,17 @@
 Decompiled and fully deobfuscated source for the Fabric client mod **CPvP Macros 3.7**
 (`cpvp-macros-3.7-1.21.11.jar`, mod id `legitcrystalmacro`, author `priyme`).
 
-This project is a standard Fabric Loom Gradle build and produces a working mod jar for
-Minecraft **1.21.11**.
+- **Original Modrinth page:** https://modrinth.com/mod/cpvp-macros
+
+**Honestly?** A lot of this client is straight-up AI slop—bloated helper classes, dead/unused macro stubs left in the jar, over-engineered UI boilerplate, and questionable code structure throughout. **That said, it actually has some genuinely good modules** if you dig through it, especially for Crystal PvP and modern 1.21 mace/spear metas.
+
+## Notable Modules & Features
+
+- **Crystal & Anchor PvP:** Crystal Macro, Crystal Tweaks, Anchor Macro, Double Anchor, Safe Anchor (with damage calc & self-damage checks)
+- **Mace & Wind Charge:** Auto Mace, Mace Swap (Breach/Density scoring), Breach Swap, Stun Slam, Perfect Wind Charge, Wind Charge Hit
+- **Shield & Combat:** Shield Breaker, Shield Popper, TriggerBot, Aim Assist, Sprint Reset, Jump Reset, Lunge / Spear Lunge / Spear Reach
+- **Utility & Survival:** Hover Totem, Hover Potion, Auto Pot, Key Pearl, Pearl Catch, Cobweb / Pressure Web, Fast XP, Speed Bridge, No Slow, No Interact, Panic Disconnect, Name Protect, Trajectory Predictor & Renderer
+- **Extras:** Modern ClickGUI with profiles, presets, search, and ModMenu integration
 
 ## Requirements
 
@@ -59,7 +68,7 @@ installed.
 2. The mod jar was remapped from intermediary to Yarn names for Minecraft
    references, and its obfuscated packages and classes were renamed into meaningful
    packages (`macro`, `feature`, `combat`, `ui`, `gui.modern`, `util`, `config`, `mixin`).
-3. All obfuscated fields and methods (1,674 members) were given semantic names at
+3. All obfuscated fields and methods (1,674+ members) were given semantic names at
    the bytecode level via Tiny mappings and `tiny-remapper`, preserving override
    chains, enum constants, and Java record components/accessors.
 4. The remapped jar was decompiled with Vineflower 1.11.1 and repaired for
