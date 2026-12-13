@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "package": "dev.priyme.legitcrystalmacro.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerListEntryMixin",
+    "PlayerEntityMixin",
+    "HandledScreenAccessor",
+    "MinecraftClientAccessor",
+    "SafeAnchorInteractionMixin",
+    "NoInteractMixin",
+    "JumpResetDamageMixin",
+    "JumpResetInputMixin",
+    "TrajectoryFovAccessor",
+    "AttackResetMixin",
+    "ChatNameProtectMixin",
+    "NoSlowMixin",
+    "EntitySlowdownMixin",
+    "PlayerListHudMixin",
+    "ShieldPopperAttackMixin",
+    "MouseInputMixin",
+    "KeyboardInputMixin",
+    "MouseLockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
